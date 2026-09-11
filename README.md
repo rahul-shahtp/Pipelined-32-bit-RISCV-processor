@@ -203,8 +203,8 @@ openroad -no_init -exit flow.tcl
 
 ## 🔗 Project Links
 
-- **OpenCores:** https://opencores.org/projects/rv32im-pipelined (SVN trunk, tag `v1.0-alpha`, LGPL-3.0)
-- **Status:** Alpha — 16/16 tests pass, 0 DRC, WNS open (see [LIMITATIONS.md](LIMITATIONS.md))
+- **OpenCores:** https://opencores.org/projects/rv32im-pipelined (SVN trunk, tag `v1.0-beta`, LGPL-3.0)
+- **Status:** Beta — 16/16 tests pass, 0 DRC, WNS open (see [LIMITATIONS.md](LIMITATIONS.md))
 
 ---
 
