@@ -207,6 +207,9 @@ openroad -no_init -exit flow.tcl
 - **Status:** Beta — 16/16 tests pass, 0 DRC, WNS open (see [LIMITATIONS.md](LIMITATIONS.md))
 
 ---
+## 📄 License
+
+Copyright © 2026 Rahul Shah <shahrahul@opencores.org>. Licensed under the **GNU Lesser General Public License v3.0** — see [LICENSE](LICENSE) for details.
 
 
 ### How to Apply These Terms to Source Files
@@ -216,7 +219,7 @@ If you contribute to or redistribute this software, attach the following notice 
 ```verilog
 // Pipelined 32-bit RISC-V (RV32IM) Processor — a five-stage pipelined
 // Verilog processor core.
-
+// Copyright (C) 2026 Rahul Shah <shahrahul@opencores.org>
 //
 // This library is free software; you can redistribute it and/or
 // modify it under the terms of the GNU Lesser General Public
